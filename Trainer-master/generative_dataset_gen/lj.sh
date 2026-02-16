@@ -1,0 +1,1 @@
+generative_training/scripts/lj.sh

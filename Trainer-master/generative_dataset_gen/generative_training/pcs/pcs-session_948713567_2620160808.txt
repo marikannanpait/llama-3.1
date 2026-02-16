@@ -1,0 +1,51 @@
+TM: Name: Vivian Lopez
+Scenario: New Patient Health Assessment
+Background: Patient is healthy, no current health complaints or signs of illness.
+D: Hi Vivian.
+P: Hi there!
+D: My name is Mallory, I'll be taking care of you today.
+P: Hi Mallory, nice to meet you.
+D: How are you doing?
+P: I'm doing well, thank you for asking!
+D: You're welcome.
+P: Uh oh.
+D: I'm a nurse practitioner.
+P: Oh, that's really cool!
+D: I may I call you Vivian.
+P: Of course, you can call me Vivian.
+D: Can you tell me your full name and date of birth?
+P: My full name is Vivian Lopez and my date of birth is April 10th, 1996.
+D: What brings you to the office today?
+P: I'm here to establish primary care.
+D: Do you have any complaints today?
+P: I'm feeling fine today, thanks for asking.
+D: What medications do you take?
+P: Just some over the counter medicines when I need them. The only pill I take regularly is my birth control.
+D: What over the counter medicines, do you take?
+P: I take ibuprofen for headaches, but nothing very often.
+D: What do you use for birth control?
+P: I use a combination birth control pill.
+D: Do you take your apri regularly?
+P: I take one a day in the morning.
+D: Do you ever Miss doses?
+P: I'm pretty good at taking them on time.
+D: Do you have any allergies?
+P: I'm not allergic to anything.
+D: Can you tell me about your medical history?
+P: Fortunately I am in good health. I haven't had any major illnesses or diseases.
+D: What pronoun do you prefer?
+P: I prefer she/her pronouns.
+D: What was your assigned gender at Birth?
+P: Female.
+D: Have you ever had surgery?
+P: I've never had any kind of surgery.
+D: Have you ever been hospitalized?
+P: I haven't.
+D: Any recent illness.
+P: No recent illnesses, thanks for asking.
+D: Do you have any family medical history?
+P: I don't think there's anything to tell! Everyone in my family is pretty healthy.
+D: Do you have any children?
+P: I don't have kids.
+D: Do you plan on having children?
+P: I haven't decided if I want kids yet.

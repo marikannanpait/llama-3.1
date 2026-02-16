@@ -1,0 +1,16 @@
+[Unit]
+Description=Whisper STT Service
+After=network.target
+
+[Service]
+Type=simple
+RemainAfterExit=no
+User=whisper
+WorkingDirectory=/home/whisper/whisper_stt
+Restart=always
+ExecStart=/home/whisper/whisper_stt/starter.sh
+StandardOutput=null
+RestartSec=1
+
+[Install]
+WantedBy=multi-user.target

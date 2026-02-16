@@ -1,0 +1,18 @@
+{
+  "name": "whisper_receiver",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "alien-utils": "git+https://github.com/RegularExpressionKft/alien-utils.git",
+    "bluebird": "^3.7.2",
+    "coffeescript": "^1.12.7",
+    "superagent": "^3.2.1",
+    "lodash": "^4.17.21"
+  }
+}

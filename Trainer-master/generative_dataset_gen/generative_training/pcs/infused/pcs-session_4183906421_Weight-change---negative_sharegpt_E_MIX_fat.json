@@ -1,0 +1,74 @@
+[
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "Patient is 130 pounds. Her weight has not changed recently"
+            },
+            {
+                "from": "human",
+                "value": "What is your current weight?"
+            },
+            {
+                "from": "gpt",
+                "value": "I'm 130 pounds."
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "Patient is 130 pounds. Her weight has not changed recently"
+            },
+            {
+                "from": "human",
+                "value": "What is your current weight?"
+            },
+            {
+                "from": "gpt",
+                "value": "I'm 130 pounds."
+            },
+            {
+                "from": "human",
+                "value": "Any weight gain or weight loss?"
+            },
+            {
+                "from": "gpt",
+                "value": "Maybe a few pounds here and there, but nothing drastic."
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "Patient is 130 pounds. Her weight has not changed recently"
+            },
+            {
+                "from": "human",
+                "value": "What is your current weight?"
+            },
+            {
+                "from": "gpt",
+                "value": "I'm 130 pounds."
+            },
+            {
+                "from": "human",
+                "value": "Any weight gain or weight loss?"
+            },
+            {
+                "from": "gpt",
+                "value": "Maybe a few pounds here and there, but nothing drastic."
+            },
+            {
+                "from": "human",
+                "value": "Are you trying to lose weight?"
+            },
+            {
+                "from": "gpt",
+                "value": "No."
+            }
+        ]
+    }
+]

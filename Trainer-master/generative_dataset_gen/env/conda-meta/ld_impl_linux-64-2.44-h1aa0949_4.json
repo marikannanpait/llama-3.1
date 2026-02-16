@@ -1,0 +1,55 @@
+{
+  "build": "h1aa0949_4",
+  "build_number": 4,
+  "channel": "https://conda.anaconda.org/conda-forge",
+  "constrains": [
+    "binutils_impl_linux-64 2.44"
+  ],
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "zstd >=1.5.7,<1.6.0a0"
+  ],
+  "extracted_package_dir": "/opt/conda/pkgs/ld_impl_linux-64-2.44-h1aa0949_4",
+  "features": "",
+  "files": [
+    "bin/x86_64-conda-linux-gnu-ld",
+    "x86_64-conda-linux-gnu/bin/ld"
+  ],
+  "fn": "ld_impl_linux-64-2.44-h1aa0949_4.conda",
+  "license": "GPL-3.0-only",
+  "link": {
+    "source": "/opt/conda/pkgs/ld_impl_linux-64-2.44-h1aa0949_4",
+    "type": 1
+  },
+  "md5": "c94ab6ff54ba5172cf1c58267005670f",
+  "name": "ld_impl_linux-64",
+  "package_tarball_full_path": "/opt/conda/pkgs/ld_impl_linux-64-2.44-h1aa0949_4.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "bin/x86_64-conda-linux-gnu-ld",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/binutils_split_1761334581390/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeh",
+        "sha256": "65d57cd270b3cce21d4f134d6372514982095a1c0800de4f03b365fed74fadb4",
+        "sha256_in_prefix": "912a490283ce4ac7f2959cebd502e26b2f0113bc879caf17dfff1c88d52af9bd",
+        "size_in_bytes": 2940688
+      },
+      {
+        "_path": "x86_64-conda-linux-gnu/bin/ld",
+        "path_type": "softlink",
+        "sha256": "65d57cd270b3cce21d4f134d6372514982095a1c0800de4f03b365fed74fadb4",
+        "size_in_bytes": 2940688
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "96b6900ca0489d9e5d0318a6b49f8eff43fd85fef6e07cb0c25344ee94cd7a3a",
+  "size": 742501,
+  "subdir": "linux-64",
+  "timestamp": 1761335175000,
+  "track_features": "",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/ld_impl_linux-64-2.44-h1aa0949_4.conda",
+  "version": "2.44"
+}

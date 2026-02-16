@@ -1,0 +1,17 @@
+[Unit]
+Description=Vllm Service
+After=network.target
+
+[Service]
+Type=simple
+RemainAfterExit=no
+User=generative
+WorkingDirectory=/home/generative/vllm
+Restart=always
+ExecStart=/home/generative/vllm/vllm_starter.sh
+StandardOutput=null
+StartLimitIntervalSec=0
+RestartSec=1
+
+[Install]
+WantedBy=multi-user.target

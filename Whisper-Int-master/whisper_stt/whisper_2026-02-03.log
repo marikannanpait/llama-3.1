@@ -1,0 +1,5 @@
+2026-02-03 07:31:51,350 exception_log CRITICAL Unhandled exception
+Traceback (most recent call last):
+  File "/mnt/c/Projects/Whisper-Int-master/whisper_stt/threadingserver.py", line 2, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'

@@ -1,0 +1,29 @@
+TM: Name: Pierre Woodgate
+Scenario: Post Operative Assessment
+Background: The patient is currently in the hospital following surgery for a bowel resection due to colon cancer. He had a history of blood in stool for four months, along with changes in bowel habits and a 15-pound weight loss. A colonoscopy and biopsy conducted 30 days ago revealed Stage 2A colon cancer. The patient believes the surgery went well but cannot recall seeing the surgeon due to post-operative grogginess. He does not seem to be able to get warm, and has a sharp pain that started in the lower abdomen and spread to whole area. The patient is fully oriented, except for uncertainty about the exact date. He knows the month and season and understands he had surgery. He has mild nausea. His past medical history includes hypertension, Type 2 Diabetes, and a childhood appendectomy. He has no known allergies and takes Metformin and Ramipril. Pain medication was resumed following the return of bowel sounds. There is no family history of cancer, and the patient is married with three children. He enjoys occasional wine consumption, smokes one pack of cigarettes daily since high school, and has no history of recreational drug use. His hobbies include reading.
+D: Hello, Mr. Pierre. My name is Yasmila. I'll be your nurse for today how are you feeling?
+P: I'm a bit groggy and I can't seem to get warm.  My stomach is a little nauseous too.
+D: Okay, I am going to start my assessment. And then I will get you something to help keep you warm. Do you know what day it is today?
+P: Thanks. I'm not sure about the date. My brain is a little foggy
+D: Do you know where you are at this time?
+P: In the clinic, I had the surgery here.
+D: Can you show me your surgical site?
+P: Sure, it's here on my left side. I have not seen it, it is all bandaged up.
+D: Okay.
+P: <|silence|>
+D: Do you have any pain in your surgical site?
+P: Yes, there's pain in my left abdomen. It's a sharp pain.
+D: How would you rate your pain on a scale of 1 to 10?
+P: 3 with 1 being no pain. The meds helped it was a 7 when it started.
+D: Do you take any other medications?
+P: Yes, Metformin and Ramipril.
+D: Do you have any previous surgeries?
+P: No, just this one. Oh and also an appendectomy when I was five.
+D: Do you drink or smoke any cigarettes?
+P: Yes, I drink wine occasionally and I am a heavy smoker.
+D: Okay.
+P: <|silence|>
+D: Assessment, we're gonna get started.
+P: Understood.
+D: Bye.
+P: Alright bye now.

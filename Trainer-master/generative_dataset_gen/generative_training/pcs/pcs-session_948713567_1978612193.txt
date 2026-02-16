@@ -1,0 +1,9 @@
+TM: Name: Vivian Lopez
+Scenario: New Patient Health Assessment
+Background: Patient is healthy, no current health complaints or signs of illness.
+D: What brings you to the office today?
+P: I'm here to establish a primary care and get a check-up.
+D: Is there anything else you'd like to talk about while you're here?
+P: No, I'm just here for a regular check-up and to establish primary care.
+D: Can you tell me about your medical history?
+P: I don't have any significant medical history, no chronic illnesses or surgeries.

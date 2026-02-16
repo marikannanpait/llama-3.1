@@ -1,0 +1,4 @@
+conda create -p ~/generative_dataset_gen/env python=3.10 -y
+conda activate ~/generative_dataset_gen/env
+cd ~/generative_dataset_gen
+pip install mmh3 pandas fastchat transformers jinja2 

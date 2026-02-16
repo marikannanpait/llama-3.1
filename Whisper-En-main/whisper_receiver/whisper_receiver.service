@@ -1,0 +1,17 @@
+[Unit]
+Description=Whisper Receiver Service
+After=network.target
+
+[Service]
+Type=simple
+RemainAfterExit=no
+User=whisper
+WorkingDirectory=/home/whisper/whisper_receiver
+Restart=always
+ExecStartPre=/bin/sleep 5
+ExecStart=/home/whisper/whisper_receiver/starter.sh
+StandardOutput=null
+RestartSec=1
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,1362 @@
+[
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "CHIEF COMPLAINT Right knee pain. SOCIAL HISTORY Patient reports she is an avid runner who enjoys participating in marathons. FAMILY HISTORY Patient denies any known family history of arthritis or other immune disease. REVIEW OF SYSTEMS Constitutional: Denies fever. Musculoskeletal: Reports right knee pain."
+            },
+            {
+                "from": "human",
+                "value": "Hi Abigail, how are you today?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hello, hi! Nice to meet you. I'm doing okay."
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "CHIEF COMPLAINT Right knee pain. SOCIAL HISTORY Patient reports she is an avid runner who enjoys participating in marathons. FAMILY HISTORY Patient denies any known family history of arthritis or other immune disease. REVIEW OF SYSTEMS Constitutional: Denies fever. Musculoskeletal: Reports right knee pain."
+            },
+            {
+                "from": "human",
+                "value": "Hi Abigail, how are you today?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hello, hi! Nice to meet you. I'm doing okay."
+            },
+            {
+                "from": "human",
+                "value": "Good, I'm Doctor Sanchez and I'm gonna go ahead and take a look. I saw in your notes that you've been having some knee pain."
+            },
+            {
+                "from": "gpt",
+                "value": "Yes, that's true. You know, it's been going on for a while. I like to run, I do jogs, I sign up for the 5k tack, you know, sometimes the marathon. And I haven't been doing longer distances because when I'm running, my right knee here just starts to ache and it's just to the point where I need your opinion."
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "CHIEF COMPLAINT Right knee pain. SOCIAL HISTORY Patient reports she is an avid runner who enjoys participating in marathons. FAMILY HISTORY Patient denies any known family history of arthritis or other immune disease. REVIEW OF SYSTEMS Constitutional: Denies fever. Musculoskeletal: Reports right knee pain."
+            },
+            {
+                "from": "human",
+                "value": "Hi Abigail, how are you today?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hello, hi! Nice to meet you. I'm doing okay."
+            },
+            {
+                "from": "human",
+                "value": "Good, I'm Doctor Sanchez and I'm gonna go ahead and take a look. I saw in your notes that you've been having some knee pain."
+            },
+            {
+                "from": "gpt",
+                "value": "Yes, that's true. You know, it's been going on for a while. I like to run, I do jogs, I sign up for the 5k tack, you know, sometimes the marathon. And I haven't been doing longer distances because when I'm running, my right knee here just starts to ache and it's just to the point where I need your opinion."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. What have you done for it so far? What makes it better? What makes it worse?"
+            },
+            {
+                "from": "gpt",
+                "value": "Well, it used to be that when I run, it aches and then I put ice on it and then it would be okay. So, I do ice and ibuprofen."
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "CHIEF COMPLAINT Right knee pain. SOCIAL HISTORY Patient reports she is an avid runner who enjoys participating in marathons. FAMILY HISTORY Patient denies any known family history of arthritis or other immune disease. REVIEW OF SYSTEMS Constitutional: Denies fever. Musculoskeletal: Reports right knee pain."
+            },
+            {
+                "from": "human",
+                "value": "Hi Abigail, how are you today?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hello, hi! Nice to meet you. I'm doing okay."
+            },
+            {
+                "from": "human",
+                "value": "Good, I'm Doctor Sanchez and I'm gonna go ahead and take a look. I saw in your notes that you've been having some knee pain."
+            },
+            {
+                "from": "gpt",
+                "value": "Yes, that's true. You know, it's been going on for a while. I like to run, I do jogs, I sign up for the 5k tack, you know, sometimes the marathon. And I haven't been doing longer distances because when I'm running, my right knee here just starts to ache and it's just to the point where I need your opinion."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. What have you done for it so far? What makes it better? What makes it worse?"
+            },
+            {
+                "from": "gpt",
+                "value": "Well, it used to be that when I run, it aches and then I put ice on it and then it would be okay. So, I do ice and ibuprofen."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. And did you see anybody for this before coming into the office here?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, my doctor Wood is my primary care provider and I talked to him about it actually over the years and this last visit, he said he referred me to you."
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "CHIEF COMPLAINT Right knee pain. SOCIAL HISTORY Patient reports she is an avid runner who enjoys participating in marathons. FAMILY HISTORY Patient denies any known family history of arthritis or other immune disease. REVIEW OF SYSTEMS Constitutional: Denies fever. Musculoskeletal: Reports right knee pain."
+            },
+            {
+                "from": "human",
+                "value": "Hi Abigail, how are you today?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hello, hi! Nice to meet you. I'm doing okay."
+            },
+            {
+                "from": "human",
+                "value": "Good, I'm Doctor Sanchez and I'm gonna go ahead and take a look. I saw in your notes that you've been having some knee pain."
+            },
+            {
+                "from": "gpt",
+                "value": "Yes, that's true. You know, it's been going on for a while. I like to run, I do jogs, I sign up for the 5k tack, you know, sometimes the marathon. And I haven't been doing longer distances because when I'm running, my right knee here just starts to ache and it's just to the point where I need your opinion."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. What have you done for it so far? What makes it better? What makes it worse?"
+            },
+            {
+                "from": "gpt",
+                "value": "Well, it used to be that when I run, it aches and then I put ice on it and then it would be okay. So, I do ice and ibuprofen."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. And did you see anybody for this before coming into the office here?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, my doctor Wood is my primary care provider and I talked to him about it actually over the years and this last visit, he said he referred me to you."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. Good. So, ice and rest make it feel better, running and activity make it hurt a little bit more, is that correct?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, that's right."
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "CHIEF COMPLAINT Right knee pain. SOCIAL HISTORY Patient reports she is an avid runner who enjoys participating in marathons. FAMILY HISTORY Patient denies any known family history of arthritis or other immune disease. REVIEW OF SYSTEMS Constitutional: Denies fever. Musculoskeletal: Reports right knee pain."
+            },
+            {
+                "from": "human",
+                "value": "Hi Abigail, how are you today?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hello, hi! Nice to meet you. I'm doing okay."
+            },
+            {
+                "from": "human",
+                "value": "Good, I'm Doctor Sanchez and I'm gonna go ahead and take a look. I saw in your notes that you've been having some knee pain."
+            },
+            {
+                "from": "gpt",
+                "value": "Yes, that's true. You know, it's been going on for a while. I like to run, I do jogs, I sign up for the 5k tack, you know, sometimes the marathon. And I haven't been doing longer distances because when I'm running, my right knee here just starts to ache and it's just to the point where I need your opinion."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. What have you done for it so far? What makes it better? What makes it worse?"
+            },
+            {
+                "from": "gpt",
+                "value": "Well, it used to be that when I run, it aches and then I put ice on it and then it would be okay. So, I do ice and ibuprofen."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. And did you see anybody for this before coming into the office here?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, my doctor Wood is my primary care provider and I talked to him about it actually over the years and this last visit, he said he referred me to you."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. Good. So, ice and rest make it feel better, running and activity make it hurt a little bit more, is that correct?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, that's right."
+            },
+            {
+                "from": "human",
+                "value": "Okay, do you have any family history of arthritis or any of those types of immune diseases?"
+            },
+            {
+                "from": "gpt",
+                "value": "I'm trying to think. No, I don't think so, no."
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "CHIEF COMPLAINT Right knee pain. SOCIAL HISTORY Patient reports she is an avid runner who enjoys participating in marathons. FAMILY HISTORY Patient denies any known family history of arthritis or other immune disease. REVIEW OF SYSTEMS Constitutional: Denies fever. Musculoskeletal: Reports right knee pain."
+            },
+            {
+                "from": "human",
+                "value": "Hi Abigail, how are you today?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hello, hi! Nice to meet you. I'm doing okay."
+            },
+            {
+                "from": "human",
+                "value": "Good, I'm Doctor Sanchez and I'm gonna go ahead and take a look. I saw in your notes that you've been having some knee pain."
+            },
+            {
+                "from": "gpt",
+                "value": "Yes, that's true. You know, it's been going on for a while. I like to run, I do jogs, I sign up for the 5k tack, you know, sometimes the marathon. And I haven't been doing longer distances because when I'm running, my right knee here just starts to ache and it's just to the point where I need your opinion."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. What have you done for it so far? What makes it better? What makes it worse?"
+            },
+            {
+                "from": "gpt",
+                "value": "Well, it used to be that when I run, it aches and then I put ice on it and then it would be okay. So, I do ice and ibuprofen."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. And did you see anybody for this before coming into the office here?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, my doctor Wood is my primary care provider and I talked to him about it actually over the years and this last visit, he said he referred me to you."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. Good. So, ice and rest make it feel better, running and activity make it hurt a little bit more, is that correct?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, that's right."
+            },
+            {
+                "from": "human",
+                "value": "Okay, do you have any family history of arthritis or any of those types of immune diseases?"
+            },
+            {
+                "from": "gpt",
+                "value": "I'm trying to think. No, I don't think so, no."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and does it primarily get worse in the morning or is it just there all the time when it comes on?"
+            },
+            {
+                "from": "gpt",
+                "value": "It actually is worse towards the end of the day."
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "CHIEF COMPLAINT Right knee pain. SOCIAL HISTORY Patient reports she is an avid runner who enjoys participating in marathons. FAMILY HISTORY Patient denies any known family history of arthritis or other immune disease. REVIEW OF SYSTEMS Constitutional: Denies fever. Musculoskeletal: Reports right knee pain."
+            },
+            {
+                "from": "human",
+                "value": "Hi Abigail, how are you today?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hello, hi! Nice to meet you. I'm doing okay."
+            },
+            {
+                "from": "human",
+                "value": "Good, I'm Doctor Sanchez and I'm gonna go ahead and take a look. I saw in your notes that you've been having some knee pain."
+            },
+            {
+                "from": "gpt",
+                "value": "Yes, that's true. You know, it's been going on for a while. I like to run, I do jogs, I sign up for the 5k tack, you know, sometimes the marathon. And I haven't been doing longer distances because when I'm running, my right knee here just starts to ache and it's just to the point where I need your opinion."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. What have you done for it so far? What makes it better? What makes it worse?"
+            },
+            {
+                "from": "gpt",
+                "value": "Well, it used to be that when I run, it aches and then I put ice on it and then it would be okay. So, I do ice and ibuprofen."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. And did you see anybody for this before coming into the office here?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, my doctor Wood is my primary care provider and I talked to him about it actually over the years and this last visit, he said he referred me to you."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. Good. So, ice and rest make it feel better, running and activity make it hurt a little bit more, is that correct?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, that's right."
+            },
+            {
+                "from": "human",
+                "value": "Okay, do you have any family history of arthritis or any of those types of immune diseases?"
+            },
+            {
+                "from": "gpt",
+                "value": "I'm trying to think. No, I don't think so, no."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and does it primarily get worse in the morning or is it just there all the time when it comes on?"
+            },
+            {
+                "from": "gpt",
+                "value": "It actually is worse towards the end of the day."
+            },
+            {
+                "from": "human",
+                "value": "Okay."
+            },
+            {
+                "from": "gpt",
+                "value": "<|silence|>"
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "CHIEF COMPLAINT Right knee pain. SOCIAL HISTORY Patient reports she is an avid runner who enjoys participating in marathons. FAMILY HISTORY Patient denies any known family history of arthritis or other immune disease. REVIEW OF SYSTEMS Constitutional: Denies fever. Musculoskeletal: Reports right knee pain."
+            },
+            {
+                "from": "human",
+                "value": "Hi Abigail, how are you today?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hello, hi! Nice to meet you. I'm doing okay."
+            },
+            {
+                "from": "human",
+                "value": "Good, I'm Doctor Sanchez and I'm gonna go ahead and take a look. I saw in your notes that you've been having some knee pain."
+            },
+            {
+                "from": "gpt",
+                "value": "Yes, that's true. You know, it's been going on for a while. I like to run, I do jogs, I sign up for the 5k tack, you know, sometimes the marathon. And I haven't been doing longer distances because when I'm running, my right knee here just starts to ache and it's just to the point where I need your opinion."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. What have you done for it so far? What makes it better? What makes it worse?"
+            },
+            {
+                "from": "gpt",
+                "value": "Well, it used to be that when I run, it aches and then I put ice on it and then it would be okay. So, I do ice and ibuprofen."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. And did you see anybody for this before coming into the office here?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, my doctor Wood is my primary care provider and I talked to him about it actually over the years and this last visit, he said he referred me to you."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. Good. So, ice and rest make it feel better, running and activity make it hurt a little bit more, is that correct?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, that's right."
+            },
+            {
+                "from": "human",
+                "value": "Okay, do you have any family history of arthritis or any of those types of immune diseases?"
+            },
+            {
+                "from": "gpt",
+                "value": "I'm trying to think. No, I don't think so, no."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and does it primarily get worse in the morning or is it just there all the time when it comes on?"
+            },
+            {
+                "from": "gpt",
+                "value": "It actually is worse towards the end of the day."
+            },
+            {
+                "from": "human",
+                "value": "Okay."
+            },
+            {
+                "from": "gpt",
+                "value": "<|silence|>"
+            },
+            {
+                "from": "human",
+                "value": "Okay, so let's go ahead and I want to do a quick examination here. Your blood pressure was 120 over 60, that's phenomenal. Your heart rate was 58, and you can tell that you're a runner with that level of heart rate. And your respirations were 14, so all of that looked very good. There was no fever when you came in. Now, I'm gonna just quickly listen to your heart and lungs, okay? Those sound good. But let's focus here on your lower extremities. I'm gonna look at your left knee first. When I move your left knee, do you get any type of pain, or does it just feel normal? And it's always your pain's always isolated to the right?"
+            },
+            {
+                "from": "gpt",
+                "value": "That feels normal."
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "CHIEF COMPLAINT Right knee pain. SOCIAL HISTORY Patient reports she is an avid runner who enjoys participating in marathons. FAMILY HISTORY Patient denies any known family history of arthritis or other immune disease. REVIEW OF SYSTEMS Constitutional: Denies fever. Musculoskeletal: Reports right knee pain."
+            },
+            {
+                "from": "human",
+                "value": "Hi Abigail, how are you today?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hello, hi! Nice to meet you. I'm doing okay."
+            },
+            {
+                "from": "human",
+                "value": "Good, I'm Doctor Sanchez and I'm gonna go ahead and take a look. I saw in your notes that you've been having some knee pain."
+            },
+            {
+                "from": "gpt",
+                "value": "Yes, that's true. You know, it's been going on for a while. I like to run, I do jogs, I sign up for the 5k tack, you know, sometimes the marathon. And I haven't been doing longer distances because when I'm running, my right knee here just starts to ache and it's just to the point where I need your opinion."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. What have you done for it so far? What makes it better? What makes it worse?"
+            },
+            {
+                "from": "gpt",
+                "value": "Well, it used to be that when I run, it aches and then I put ice on it and then it would be okay. So, I do ice and ibuprofen."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. And did you see anybody for this before coming into the office here?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, my doctor Wood is my primary care provider and I talked to him about it actually over the years and this last visit, he said he referred me to you."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. Good. So, ice and rest make it feel better, running and activity make it hurt a little bit more, is that correct?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, that's right."
+            },
+            {
+                "from": "human",
+                "value": "Okay, do you have any family history of arthritis or any of those types of immune diseases?"
+            },
+            {
+                "from": "gpt",
+                "value": "I'm trying to think. No, I don't think so, no."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and does it primarily get worse in the morning or is it just there all the time when it comes on?"
+            },
+            {
+                "from": "gpt",
+                "value": "It actually is worse towards the end of the day."
+            },
+            {
+                "from": "human",
+                "value": "Okay."
+            },
+            {
+                "from": "gpt",
+                "value": "<|silence|>"
+            },
+            {
+                "from": "human",
+                "value": "Okay, so let's go ahead and I want to do a quick examination here. Your blood pressure was 120 over 60, that's phenomenal. Your heart rate was 58, and you can tell that you're a runner with that level of heart rate. And your respirations were 14, so all of that looked very good. There was no fever when you came in. Now, I'm gonna just quickly listen to your heart and lungs, okay? Those sound good. But let's focus here on your lower extremities. I'm gonna look at your left knee first. When I move your left knee, do you get any type of pain, or does it just feel normal? And it's always your pain's always isolated to the right?"
+            },
+            {
+                "from": "gpt",
+                "value": "That feels normal."
+            },
+            {
+                "from": "human",
+                "value": "Okay, let me, I just want you to back up here on the stretcher a little bit more, and I'm just gonna do some movement of your knee, any okay? So, I want you to push your leg out against my hand. Does that hurt?"
+            },
+            {
+                "from": "gpt",
+                "value": "No."
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "CHIEF COMPLAINT Right knee pain. SOCIAL HISTORY Patient reports she is an avid runner who enjoys participating in marathons. FAMILY HISTORY Patient denies any known family history of arthritis or other immune disease. REVIEW OF SYSTEMS Constitutional: Denies fever. Musculoskeletal: Reports right knee pain."
+            },
+            {
+                "from": "human",
+                "value": "Hi Abigail, how are you today?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hello, hi! Nice to meet you. I'm doing okay."
+            },
+            {
+                "from": "human",
+                "value": "Good, I'm Doctor Sanchez and I'm gonna go ahead and take a look. I saw in your notes that you've been having some knee pain."
+            },
+            {
+                "from": "gpt",
+                "value": "Yes, that's true. You know, it's been going on for a while. I like to run, I do jogs, I sign up for the 5k tack, you know, sometimes the marathon. And I haven't been doing longer distances because when I'm running, my right knee here just starts to ache and it's just to the point where I need your opinion."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. What have you done for it so far? What makes it better? What makes it worse?"
+            },
+            {
+                "from": "gpt",
+                "value": "Well, it used to be that when I run, it aches and then I put ice on it and then it would be okay. So, I do ice and ibuprofen."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. And did you see anybody for this before coming into the office here?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, my doctor Wood is my primary care provider and I talked to him about it actually over the years and this last visit, he said he referred me to you."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. Good. So, ice and rest make it feel better, running and activity make it hurt a little bit more, is that correct?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, that's right."
+            },
+            {
+                "from": "human",
+                "value": "Okay, do you have any family history of arthritis or any of those types of immune diseases?"
+            },
+            {
+                "from": "gpt",
+                "value": "I'm trying to think. No, I don't think so, no."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and does it primarily get worse in the morning or is it just there all the time when it comes on?"
+            },
+            {
+                "from": "gpt",
+                "value": "It actually is worse towards the end of the day."
+            },
+            {
+                "from": "human",
+                "value": "Okay."
+            },
+            {
+                "from": "gpt",
+                "value": "<|silence|>"
+            },
+            {
+                "from": "human",
+                "value": "Okay, so let's go ahead and I want to do a quick examination here. Your blood pressure was 120 over 60, that's phenomenal. Your heart rate was 58, and you can tell that you're a runner with that level of heart rate. And your respirations were 14, so all of that looked very good. There was no fever when you came in. Now, I'm gonna just quickly listen to your heart and lungs, okay? Those sound good. But let's focus here on your lower extremities. I'm gonna look at your left knee first. When I move your left knee, do you get any type of pain, or does it just feel normal? And it's always your pain's always isolated to the right?"
+            },
+            {
+                "from": "gpt",
+                "value": "That feels normal."
+            },
+            {
+                "from": "human",
+                "value": "Okay, let me, I just want you to back up here on the stretcher a little bit more, and I'm just gonna do some movement of your knee, any okay? So, I want you to push your leg out against my hand. Does that hurt?"
+            },
+            {
+                "from": "gpt",
+                "value": "No."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and if you pull back, does that hurt a little bit?"
+            },
+            {
+                "from": "gpt",
+                "value": "No."
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "CHIEF COMPLAINT Right knee pain. SOCIAL HISTORY Patient reports she is an avid runner who enjoys participating in marathons. FAMILY HISTORY Patient denies any known family history of arthritis or other immune disease. REVIEW OF SYSTEMS Constitutional: Denies fever. Musculoskeletal: Reports right knee pain."
+            },
+            {
+                "from": "human",
+                "value": "Hi Abigail, how are you today?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hello, hi! Nice to meet you. I'm doing okay."
+            },
+            {
+                "from": "human",
+                "value": "Good, I'm Doctor Sanchez and I'm gonna go ahead and take a look. I saw in your notes that you've been having some knee pain."
+            },
+            {
+                "from": "gpt",
+                "value": "Yes, that's true. You know, it's been going on for a while. I like to run, I do jogs, I sign up for the 5k tack, you know, sometimes the marathon. And I haven't been doing longer distances because when I'm running, my right knee here just starts to ache and it's just to the point where I need your opinion."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. What have you done for it so far? What makes it better? What makes it worse?"
+            },
+            {
+                "from": "gpt",
+                "value": "Well, it used to be that when I run, it aches and then I put ice on it and then it would be okay. So, I do ice and ibuprofen."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. And did you see anybody for this before coming into the office here?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, my doctor Wood is my primary care provider and I talked to him about it actually over the years and this last visit, he said he referred me to you."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. Good. So, ice and rest make it feel better, running and activity make it hurt a little bit more, is that correct?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, that's right."
+            },
+            {
+                "from": "human",
+                "value": "Okay, do you have any family history of arthritis or any of those types of immune diseases?"
+            },
+            {
+                "from": "gpt",
+                "value": "I'm trying to think. No, I don't think so, no."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and does it primarily get worse in the morning or is it just there all the time when it comes on?"
+            },
+            {
+                "from": "gpt",
+                "value": "It actually is worse towards the end of the day."
+            },
+            {
+                "from": "human",
+                "value": "Okay."
+            },
+            {
+                "from": "gpt",
+                "value": "<|silence|>"
+            },
+            {
+                "from": "human",
+                "value": "Okay, so let's go ahead and I want to do a quick examination here. Your blood pressure was 120 over 60, that's phenomenal. Your heart rate was 58, and you can tell that you're a runner with that level of heart rate. And your respirations were 14, so all of that looked very good. There was no fever when you came in. Now, I'm gonna just quickly listen to your heart and lungs, okay? Those sound good. But let's focus here on your lower extremities. I'm gonna look at your left knee first. When I move your left knee, do you get any type of pain, or does it just feel normal? And it's always your pain's always isolated to the right?"
+            },
+            {
+                "from": "gpt",
+                "value": "That feels normal."
+            },
+            {
+                "from": "human",
+                "value": "Okay, let me, I just want you to back up here on the stretcher a little bit more, and I'm just gonna do some movement of your knee, any okay? So, I want you to push your leg out against my hand. Does that hurt?"
+            },
+            {
+                "from": "gpt",
+                "value": "No."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and if you pull back, does that hurt a little bit?"
+            },
+            {
+                "from": "gpt",
+                "value": "No."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and I'm gonna move it around. So, when I look at the knee, there is no redness, there's no swelling. I can appreciate a small amount of effusion, and that means that there's a little bit of fluid under the knee or in that knee's joint space. And there are several reasons that could be. Now, when I push on your knee, does it hurt more on the inside or does it hurt more on the outside here?"
+            },
+            {
+                "from": "gpt",
+                "value": "The right knee here hurts on the outside."
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "CHIEF COMPLAINT Right knee pain. SOCIAL HISTORY Patient reports she is an avid runner who enjoys participating in marathons. FAMILY HISTORY Patient denies any known family history of arthritis or other immune disease. REVIEW OF SYSTEMS Constitutional: Denies fever. Musculoskeletal: Reports right knee pain."
+            },
+            {
+                "from": "human",
+                "value": "Hi Abigail, how are you today?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hello, hi! Nice to meet you. I'm doing okay."
+            },
+            {
+                "from": "human",
+                "value": "Good, I'm Doctor Sanchez and I'm gonna go ahead and take a look. I saw in your notes that you've been having some knee pain."
+            },
+            {
+                "from": "gpt",
+                "value": "Yes, that's true. You know, it's been going on for a while. I like to run, I do jogs, I sign up for the 5k tack, you know, sometimes the marathon. And I haven't been doing longer distances because when I'm running, my right knee here just starts to ache and it's just to the point where I need your opinion."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. What have you done for it so far? What makes it better? What makes it worse?"
+            },
+            {
+                "from": "gpt",
+                "value": "Well, it used to be that when I run, it aches and then I put ice on it and then it would be okay. So, I do ice and ibuprofen."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. And did you see anybody for this before coming into the office here?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, my doctor Wood is my primary care provider and I talked to him about it actually over the years and this last visit, he said he referred me to you."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. Good. So, ice and rest make it feel better, running and activity make it hurt a little bit more, is that correct?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, that's right."
+            },
+            {
+                "from": "human",
+                "value": "Okay, do you have any family history of arthritis or any of those types of immune diseases?"
+            },
+            {
+                "from": "gpt",
+                "value": "I'm trying to think. No, I don't think so, no."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and does it primarily get worse in the morning or is it just there all the time when it comes on?"
+            },
+            {
+                "from": "gpt",
+                "value": "It actually is worse towards the end of the day."
+            },
+            {
+                "from": "human",
+                "value": "Okay."
+            },
+            {
+                "from": "gpt",
+                "value": "<|silence|>"
+            },
+            {
+                "from": "human",
+                "value": "Okay, so let's go ahead and I want to do a quick examination here. Your blood pressure was 120 over 60, that's phenomenal. Your heart rate was 58, and you can tell that you're a runner with that level of heart rate. And your respirations were 14, so all of that looked very good. There was no fever when you came in. Now, I'm gonna just quickly listen to your heart and lungs, okay? Those sound good. But let's focus here on your lower extremities. I'm gonna look at your left knee first. When I move your left knee, do you get any type of pain, or does it just feel normal? And it's always your pain's always isolated to the right?"
+            },
+            {
+                "from": "gpt",
+                "value": "That feels normal."
+            },
+            {
+                "from": "human",
+                "value": "Okay, let me, I just want you to back up here on the stretcher a little bit more, and I'm just gonna do some movement of your knee, any okay? So, I want you to push your leg out against my hand. Does that hurt?"
+            },
+            {
+                "from": "gpt",
+                "value": "No."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and if you pull back, does that hurt a little bit?"
+            },
+            {
+                "from": "gpt",
+                "value": "No."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and I'm gonna move it around. So, when I look at the knee, there is no redness, there's no swelling. I can appreciate a small amount of effusion, and that means that there's a little bit of fluid under the knee or in that knee's joint space. And there are several reasons that could be. Now, when I push on your knee, does it hurt more on the inside or does it hurt more on the outside here?"
+            },
+            {
+                "from": "gpt",
+                "value": "The right knee here hurts on the outside."
+            },
+            {
+                "from": "human",
+                "value": "Okay, you've got a good pedal pulse, so you know you can feel that. And when I touch your feet, you don't have any numbness or tingling or anything like that?"
+            },
+            {
+                "from": "gpt",
+                "value": "No, uh-uh."
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "CHIEF COMPLAINT Right knee pain. SOCIAL HISTORY Patient reports she is an avid runner who enjoys participating in marathons. FAMILY HISTORY Patient denies any known family history of arthritis or other immune disease. REVIEW OF SYSTEMS Constitutional: Denies fever. Musculoskeletal: Reports right knee pain."
+            },
+            {
+                "from": "human",
+                "value": "Hi Abigail, how are you today?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hello, hi! Nice to meet you. I'm doing okay."
+            },
+            {
+                "from": "human",
+                "value": "Good, I'm Doctor Sanchez and I'm gonna go ahead and take a look. I saw in your notes that you've been having some knee pain."
+            },
+            {
+                "from": "gpt",
+                "value": "Yes, that's true. You know, it's been going on for a while. I like to run, I do jogs, I sign up for the 5k tack, you know, sometimes the marathon. And I haven't been doing longer distances because when I'm running, my right knee here just starts to ache and it's just to the point where I need your opinion."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. What have you done for it so far? What makes it better? What makes it worse?"
+            },
+            {
+                "from": "gpt",
+                "value": "Well, it used to be that when I run, it aches and then I put ice on it and then it would be okay. So, I do ice and ibuprofen."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. And did you see anybody for this before coming into the office here?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, my doctor Wood is my primary care provider and I talked to him about it actually over the years and this last visit, he said he referred me to you."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. Good. So, ice and rest make it feel better, running and activity make it hurt a little bit more, is that correct?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, that's right."
+            },
+            {
+                "from": "human",
+                "value": "Okay, do you have any family history of arthritis or any of those types of immune diseases?"
+            },
+            {
+                "from": "gpt",
+                "value": "I'm trying to think. No, I don't think so, no."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and does it primarily get worse in the morning or is it just there all the time when it comes on?"
+            },
+            {
+                "from": "gpt",
+                "value": "It actually is worse towards the end of the day."
+            },
+            {
+                "from": "human",
+                "value": "Okay."
+            },
+            {
+                "from": "gpt",
+                "value": "<|silence|>"
+            },
+            {
+                "from": "human",
+                "value": "Okay, so let's go ahead and I want to do a quick examination here. Your blood pressure was 120 over 60, that's phenomenal. Your heart rate was 58, and you can tell that you're a runner with that level of heart rate. And your respirations were 14, so all of that looked very good. There was no fever when you came in. Now, I'm gonna just quickly listen to your heart and lungs, okay? Those sound good. But let's focus here on your lower extremities. I'm gonna look at your left knee first. When I move your left knee, do you get any type of pain, or does it just feel normal? And it's always your pain's always isolated to the right?"
+            },
+            {
+                "from": "gpt",
+                "value": "That feels normal."
+            },
+            {
+                "from": "human",
+                "value": "Okay, let me, I just want you to back up here on the stretcher a little bit more, and I'm just gonna do some movement of your knee, any okay? So, I want you to push your leg out against my hand. Does that hurt?"
+            },
+            {
+                "from": "gpt",
+                "value": "No."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and if you pull back, does that hurt a little bit?"
+            },
+            {
+                "from": "gpt",
+                "value": "No."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and I'm gonna move it around. So, when I look at the knee, there is no redness, there's no swelling. I can appreciate a small amount of effusion, and that means that there's a little bit of fluid under the knee or in that knee's joint space. And there are several reasons that could be. Now, when I push on your knee, does it hurt more on the inside or does it hurt more on the outside here?"
+            },
+            {
+                "from": "gpt",
+                "value": "The right knee here hurts on the outside."
+            },
+            {
+                "from": "human",
+                "value": "Okay, you've got a good pedal pulse, so you know you can feel that. And when I touch your feet, you don't have any numbness or tingling or anything like that?"
+            },
+            {
+                "from": "gpt",
+                "value": "No, uh-uh."
+            },
+            {
+                "from": "human",
+                "value": "Okay, well, what I want to tell you is that I think you have a knee sprain from overuse, and we see that sometimes in runners. Now, unfortunately, you're gonna have to take some time off of active running, but I don't think it will be that long until we can get you up and running again. Now, I reviewed the x-rays that we did when you first came into the office here this morning, and the joint spaces of that right knee are well maintained. I don't see any evidence of any fracture, and when compared to the left knee, everything looks good. So, I don't even see any signs of any arthritis that I would've been suspecting. I would like you to stay on two Tylenol 500 milligrams and two ibuprofen 200 milligram tablets, and I want you to take that three times a day, and that's gonna help with both the pain and the inflammation. I'm also gonna order some physical therapy for your right knee, and that physical therapy will help strengthen the lower extremities and give you a little bit of balance. They'll be able to recommend good running exercises for you. I do want to follow up with you in two weeks and see if we're getting better. So, let's no running for two weeks, and if we're improving, then we'll move on and probably start adding some additional activity. Does that sound like a plan?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, that does. I was curious, so I will lay off the running for now. Can I lift weights and do like my squats and those type of exercises at the gym?"
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "CHIEF COMPLAINT Right knee pain. SOCIAL HISTORY Patient reports she is an avid runner who enjoys participating in marathons. FAMILY HISTORY Patient denies any known family history of arthritis or other immune disease. REVIEW OF SYSTEMS Constitutional: Denies fever. Musculoskeletal: Reports right knee pain."
+            },
+            {
+                "from": "human",
+                "value": "Hi Abigail, how are you today?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hello, hi! Nice to meet you. I'm doing okay."
+            },
+            {
+                "from": "human",
+                "value": "Good, I'm Doctor Sanchez and I'm gonna go ahead and take a look. I saw in your notes that you've been having some knee pain."
+            },
+            {
+                "from": "gpt",
+                "value": "Yes, that's true. You know, it's been going on for a while. I like to run, I do jogs, I sign up for the 5k tack, you know, sometimes the marathon. And I haven't been doing longer distances because when I'm running, my right knee here just starts to ache and it's just to the point where I need your opinion."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. What have you done for it so far? What makes it better? What makes it worse?"
+            },
+            {
+                "from": "gpt",
+                "value": "Well, it used to be that when I run, it aches and then I put ice on it and then it would be okay. So, I do ice and ibuprofen."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. And did you see anybody for this before coming into the office here?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, my doctor Wood is my primary care provider and I talked to him about it actually over the years and this last visit, he said he referred me to you."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. Good. So, ice and rest make it feel better, running and activity make it hurt a little bit more, is that correct?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, that's right."
+            },
+            {
+                "from": "human",
+                "value": "Okay, do you have any family history of arthritis or any of those types of immune diseases?"
+            },
+            {
+                "from": "gpt",
+                "value": "I'm trying to think. No, I don't think so, no."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and does it primarily get worse in the morning or is it just there all the time when it comes on?"
+            },
+            {
+                "from": "gpt",
+                "value": "It actually is worse towards the end of the day."
+            },
+            {
+                "from": "human",
+                "value": "Okay."
+            },
+            {
+                "from": "gpt",
+                "value": "<|silence|>"
+            },
+            {
+                "from": "human",
+                "value": "Okay, so let's go ahead and I want to do a quick examination here. Your blood pressure was 120 over 60, that's phenomenal. Your heart rate was 58, and you can tell that you're a runner with that level of heart rate. And your respirations were 14, so all of that looked very good. There was no fever when you came in. Now, I'm gonna just quickly listen to your heart and lungs, okay? Those sound good. But let's focus here on your lower extremities. I'm gonna look at your left knee first. When I move your left knee, do you get any type of pain, or does it just feel normal? And it's always your pain's always isolated to the right?"
+            },
+            {
+                "from": "gpt",
+                "value": "That feels normal."
+            },
+            {
+                "from": "human",
+                "value": "Okay, let me, I just want you to back up here on the stretcher a little bit more, and I'm just gonna do some movement of your knee, any okay? So, I want you to push your leg out against my hand. Does that hurt?"
+            },
+            {
+                "from": "gpt",
+                "value": "No."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and if you pull back, does that hurt a little bit?"
+            },
+            {
+                "from": "gpt",
+                "value": "No."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and I'm gonna move it around. So, when I look at the knee, there is no redness, there's no swelling. I can appreciate a small amount of effusion, and that means that there's a little bit of fluid under the knee or in that knee's joint space. And there are several reasons that could be. Now, when I push on your knee, does it hurt more on the inside or does it hurt more on the outside here?"
+            },
+            {
+                "from": "gpt",
+                "value": "The right knee here hurts on the outside."
+            },
+            {
+                "from": "human",
+                "value": "Okay, you've got a good pedal pulse, so you know you can feel that. And when I touch your feet, you don't have any numbness or tingling or anything like that?"
+            },
+            {
+                "from": "gpt",
+                "value": "No, uh-uh."
+            },
+            {
+                "from": "human",
+                "value": "Okay, well, what I want to tell you is that I think you have a knee sprain from overuse, and we see that sometimes in runners. Now, unfortunately, you're gonna have to take some time off of active running, but I don't think it will be that long until we can get you up and running again. Now, I reviewed the x-rays that we did when you first came into the office here this morning, and the joint spaces of that right knee are well maintained. I don't see any evidence of any fracture, and when compared to the left knee, everything looks good. So, I don't even see any signs of any arthritis that I would've been suspecting. I would like you to stay on two Tylenol 500 milligrams and two ibuprofen 200 milligram tablets, and I want you to take that three times a day, and that's gonna help with both the pain and the inflammation. I'm also gonna order some physical therapy for your right knee, and that physical therapy will help strengthen the lower extremities and give you a little bit of balance. They'll be able to recommend good running exercises for you. I do want to follow up with you in two weeks and see if we're getting better. So, let's no running for two weeks, and if we're improving, then we'll move on and probably start adding some additional activity. Does that sound like a plan?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, that does. I was curious, so I will lay off the running for now. Can I lift weights and do like my squats and those type of exercises at the gym?"
+            },
+            {
+                "from": "human",
+                "value": "Yeah, absolutely. And those are good exercises, but I'd like you to get that first physical therapy appointment in, and they'll be able to talk with you on what the best exercises are for you to do."
+            },
+            {
+                "from": "gpt",
+                "value": "Okay, got it."
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "CHIEF COMPLAINT Right knee pain. SOCIAL HISTORY Patient reports she is an avid runner who enjoys participating in marathons. FAMILY HISTORY Patient denies any known family history of arthritis or other immune disease. REVIEW OF SYSTEMS Constitutional: Denies fever. Musculoskeletal: Reports right knee pain."
+            },
+            {
+                "from": "human",
+                "value": "Hi Abigail, how are you today?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hello, hi! Nice to meet you. I'm doing okay."
+            },
+            {
+                "from": "human",
+                "value": "Good, I'm Doctor Sanchez and I'm gonna go ahead and take a look. I saw in your notes that you've been having some knee pain."
+            },
+            {
+                "from": "gpt",
+                "value": "Yes, that's true. You know, it's been going on for a while. I like to run, I do jogs, I sign up for the 5k tack, you know, sometimes the marathon. And I haven't been doing longer distances because when I'm running, my right knee here just starts to ache and it's just to the point where I need your opinion."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. What have you done for it so far? What makes it better? What makes it worse?"
+            },
+            {
+                "from": "gpt",
+                "value": "Well, it used to be that when I run, it aches and then I put ice on it and then it would be okay. So, I do ice and ibuprofen."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. And did you see anybody for this before coming into the office here?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, my doctor Wood is my primary care provider and I talked to him about it actually over the years and this last visit, he said he referred me to you."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. Good. So, ice and rest make it feel better, running and activity make it hurt a little bit more, is that correct?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, that's right."
+            },
+            {
+                "from": "human",
+                "value": "Okay, do you have any family history of arthritis or any of those types of immune diseases?"
+            },
+            {
+                "from": "gpt",
+                "value": "I'm trying to think. No, I don't think so, no."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and does it primarily get worse in the morning or is it just there all the time when it comes on?"
+            },
+            {
+                "from": "gpt",
+                "value": "It actually is worse towards the end of the day."
+            },
+            {
+                "from": "human",
+                "value": "Okay."
+            },
+            {
+                "from": "gpt",
+                "value": "<|silence|>"
+            },
+            {
+                "from": "human",
+                "value": "Okay, so let's go ahead and I want to do a quick examination here. Your blood pressure was 120 over 60, that's phenomenal. Your heart rate was 58, and you can tell that you're a runner with that level of heart rate. And your respirations were 14, so all of that looked very good. There was no fever when you came in. Now, I'm gonna just quickly listen to your heart and lungs, okay? Those sound good. But let's focus here on your lower extremities. I'm gonna look at your left knee first. When I move your left knee, do you get any type of pain, or does it just feel normal? And it's always your pain's always isolated to the right?"
+            },
+            {
+                "from": "gpt",
+                "value": "That feels normal."
+            },
+            {
+                "from": "human",
+                "value": "Okay, let me, I just want you to back up here on the stretcher a little bit more, and I'm just gonna do some movement of your knee, any okay? So, I want you to push your leg out against my hand. Does that hurt?"
+            },
+            {
+                "from": "gpt",
+                "value": "No."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and if you pull back, does that hurt a little bit?"
+            },
+            {
+                "from": "gpt",
+                "value": "No."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and I'm gonna move it around. So, when I look at the knee, there is no redness, there's no swelling. I can appreciate a small amount of effusion, and that means that there's a little bit of fluid under the knee or in that knee's joint space. And there are several reasons that could be. Now, when I push on your knee, does it hurt more on the inside or does it hurt more on the outside here?"
+            },
+            {
+                "from": "gpt",
+                "value": "The right knee here hurts on the outside."
+            },
+            {
+                "from": "human",
+                "value": "Okay, you've got a good pedal pulse, so you know you can feel that. And when I touch your feet, you don't have any numbness or tingling or anything like that?"
+            },
+            {
+                "from": "gpt",
+                "value": "No, uh-uh."
+            },
+            {
+                "from": "human",
+                "value": "Okay, well, what I want to tell you is that I think you have a knee sprain from overuse, and we see that sometimes in runners. Now, unfortunately, you're gonna have to take some time off of active running, but I don't think it will be that long until we can get you up and running again. Now, I reviewed the x-rays that we did when you first came into the office here this morning, and the joint spaces of that right knee are well maintained. I don't see any evidence of any fracture, and when compared to the left knee, everything looks good. So, I don't even see any signs of any arthritis that I would've been suspecting. I would like you to stay on two Tylenol 500 milligrams and two ibuprofen 200 milligram tablets, and I want you to take that three times a day, and that's gonna help with both the pain and the inflammation. I'm also gonna order some physical therapy for your right knee, and that physical therapy will help strengthen the lower extremities and give you a little bit of balance. They'll be able to recommend good running exercises for you. I do want to follow up with you in two weeks and see if we're getting better. So, let's no running for two weeks, and if we're improving, then we'll move on and probably start adding some additional activity. Does that sound like a plan?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, that does. I was curious, so I will lay off the running for now. Can I lift weights and do like my squats and those type of exercises at the gym?"
+            },
+            {
+                "from": "human",
+                "value": "Yeah, absolutely. And those are good exercises, but I'd like you to get that first physical therapy appointment in, and they'll be able to talk with you on what the best exercises are for you to do."
+            },
+            {
+                "from": "gpt",
+                "value": "Okay, got it."
+            },
+            {
+                "from": "human",
+                "value": "Any questions?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hmmm, no, I don't think so."
+            }
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "from": "system",
+                "value": "CHIEF COMPLAINT Right knee pain. SOCIAL HISTORY Patient reports she is an avid runner who enjoys participating in marathons. FAMILY HISTORY Patient denies any known family history of arthritis or other immune disease. REVIEW OF SYSTEMS Constitutional: Denies fever. Musculoskeletal: Reports right knee pain."
+            },
+            {
+                "from": "human",
+                "value": "Hi Abigail, how are you today?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hello, hi! Nice to meet you. I'm doing okay."
+            },
+            {
+                "from": "human",
+                "value": "Good, I'm Doctor Sanchez and I'm gonna go ahead and take a look. I saw in your notes that you've been having some knee pain."
+            },
+            {
+                "from": "gpt",
+                "value": "Yes, that's true. You know, it's been going on for a while. I like to run, I do jogs, I sign up for the 5k tack, you know, sometimes the marathon. And I haven't been doing longer distances because when I'm running, my right knee here just starts to ache and it's just to the point where I need your opinion."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. What have you done for it so far? What makes it better? What makes it worse?"
+            },
+            {
+                "from": "gpt",
+                "value": "Well, it used to be that when I run, it aches and then I put ice on it and then it would be okay. So, I do ice and ibuprofen."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. And did you see anybody for this before coming into the office here?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, my doctor Wood is my primary care provider and I talked to him about it actually over the years and this last visit, he said he referred me to you."
+            },
+            {
+                "from": "human",
+                "value": "Okay, okay. Good. So, ice and rest make it feel better, running and activity make it hurt a little bit more, is that correct?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, that's right."
+            },
+            {
+                "from": "human",
+                "value": "Okay, do you have any family history of arthritis or any of those types of immune diseases?"
+            },
+            {
+                "from": "gpt",
+                "value": "I'm trying to think. No, I don't think so, no."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and does it primarily get worse in the morning or is it just there all the time when it comes on?"
+            },
+            {
+                "from": "gpt",
+                "value": "It actually is worse towards the end of the day."
+            },
+            {
+                "from": "human",
+                "value": "Okay."
+            },
+            {
+                "from": "gpt",
+                "value": "<|silence|>"
+            },
+            {
+                "from": "human",
+                "value": "Okay, so let's go ahead and I want to do a quick examination here. Your blood pressure was 120 over 60, that's phenomenal. Your heart rate was 58, and you can tell that you're a runner with that level of heart rate. And your respirations were 14, so all of that looked very good. There was no fever when you came in. Now, I'm gonna just quickly listen to your heart and lungs, okay? Those sound good. But let's focus here on your lower extremities. I'm gonna look at your left knee first. When I move your left knee, do you get any type of pain, or does it just feel normal? And it's always your pain's always isolated to the right?"
+            },
+            {
+                "from": "gpt",
+                "value": "That feels normal."
+            },
+            {
+                "from": "human",
+                "value": "Okay, let me, I just want you to back up here on the stretcher a little bit more, and I'm just gonna do some movement of your knee, any okay? So, I want you to push your leg out against my hand. Does that hurt?"
+            },
+            {
+                "from": "gpt",
+                "value": "No."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and if you pull back, does that hurt a little bit?"
+            },
+            {
+                "from": "gpt",
+                "value": "No."
+            },
+            {
+                "from": "human",
+                "value": "Okay, and I'm gonna move it around. So, when I look at the knee, there is no redness, there's no swelling. I can appreciate a small amount of effusion, and that means that there's a little bit of fluid under the knee or in that knee's joint space. And there are several reasons that could be. Now, when I push on your knee, does it hurt more on the inside or does it hurt more on the outside here?"
+            },
+            {
+                "from": "gpt",
+                "value": "The right knee here hurts on the outside."
+            },
+            {
+                "from": "human",
+                "value": "Okay, you've got a good pedal pulse, so you know you can feel that. And when I touch your feet, you don't have any numbness or tingling or anything like that?"
+            },
+            {
+                "from": "gpt",
+                "value": "No, uh-uh."
+            },
+            {
+                "from": "human",
+                "value": "Okay, well, what I want to tell you is that I think you have a knee sprain from overuse, and we see that sometimes in runners. Now, unfortunately, you're gonna have to take some time off of active running, but I don't think it will be that long until we can get you up and running again. Now, I reviewed the x-rays that we did when you first came into the office here this morning, and the joint spaces of that right knee are well maintained. I don't see any evidence of any fracture, and when compared to the left knee, everything looks good. So, I don't even see any signs of any arthritis that I would've been suspecting. I would like you to stay on two Tylenol 500 milligrams and two ibuprofen 200 milligram tablets, and I want you to take that three times a day, and that's gonna help with both the pain and the inflammation. I'm also gonna order some physical therapy for your right knee, and that physical therapy will help strengthen the lower extremities and give you a little bit of balance. They'll be able to recommend good running exercises for you. I do want to follow up with you in two weeks and see if we're getting better. So, let's no running for two weeks, and if we're improving, then we'll move on and probably start adding some additional activity. Does that sound like a plan?"
+            },
+            {
+                "from": "gpt",
+                "value": "Yeah, that does. I was curious, so I will lay off the running for now. Can I lift weights and do like my squats and those type of exercises at the gym?"
+            },
+            {
+                "from": "human",
+                "value": "Yeah, absolutely. And those are good exercises, but I'd like you to get that first physical therapy appointment in, and they'll be able to talk with you on what the best exercises are for you to do."
+            },
+            {
+                "from": "gpt",
+                "value": "Okay, got it."
+            },
+            {
+                "from": "human",
+                "value": "Any questions?"
+            },
+            {
+                "from": "gpt",
+                "value": "Hmmm, no, I don't think so."
+            },
+            {
+                "from": "human",
+                "value": "Okay, thank you, Abigail. And like I said, stop out at the desk, and we'll make an appointment for two weeks."
+            },
+            {
+                "from": "gpt",
+                "value": "Okay, thanks, doctor."
+            }
+        ]
+    }
+]
